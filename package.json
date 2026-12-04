@@ -15,7 +15,7 @@
     "test:e2e:faults": "pnpm --filter @boxoffice/e2e test:faults"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "fast-check": "^4.11.0",
     "yaml": "^2.9.1"
   }
