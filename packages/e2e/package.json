@@ -10,7 +10,7 @@
   "dependencies": {
     "@boxoffice/admission": "workspace:*",
     "@boxoffice/platform": "workspace:*",
-    "ioredis": "^6.1.0",
+    "ioredis": "^6.1.1",
     "kafkajs": "^2.2.4",
     "pg": "^8.13.0"
   },
