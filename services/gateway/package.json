@@ -10,11 +10,11 @@
   "dependencies": {
     "@boxoffice/admission": "workspace:*",
     "@boxoffice/platform": "workspace:*",
-    "fastify": "^5.12.8",
-    "ioredis": "^6.1.1"
+    "fastify": "^5.12.9",
+    "ioredis": "^6.2.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "^5.6.0",
     "vitest": "^5.1.2"
   }
