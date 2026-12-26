@@ -1,4 +1,4 @@
-import fc from "fast-check";
+import * as fc from "fast-check";
 import Redis from "ioredis";
 import { afterAll, describe, expect, it } from "vitest";
 import { RateLimiter } from "./rate-limiter";
