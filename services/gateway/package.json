@@ -10,7 +10,7 @@
   "dependencies": {
     "@boxoffice/admission": "workspace:*",
     "@boxoffice/platform": "workspace:*",
-    "fastify": "^5.12.9",
+    "fastify": "^5.12.10",
     "ioredis": "^6.2.0"
   },
   "devDependencies": {
