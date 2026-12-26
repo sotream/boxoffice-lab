@@ -1,4 +1,4 @@
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { describe, expect, it } from "vitest";
 import { INTERNAL_AUTH_MAX_SKEW_MS, internalAuthFresh, signInternalRequest, verifyInternalRequest } from "./internal-auth";
 

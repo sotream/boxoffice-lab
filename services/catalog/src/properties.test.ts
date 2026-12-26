@@ -1,5 +1,5 @@
 import "reflect-metadata";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import Redis from "ioredis";
 import { Module } from "@nestjs/common";
 import { NestFactory } from "@nestjs/core";
